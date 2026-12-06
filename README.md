@@ -1,4 +1,4 @@
-# handfx
+# palmistry
 
 hand tracking thing. you wave your hands at the webcam and stuff happens. thats it thats the project
 
@@ -9,8 +9,8 @@ runs fully on your machine. no account, no cloud, nothing
 ## run it
 
 ```bash
-git clone https://github.com/RynLarps/handfx.git
-cd handfx
+git clone https://github.com/RynLarps/palmistry.git
+cd palmistry
 bash run.sh
 ```
 
